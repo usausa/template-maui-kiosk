@@ -18,16 +18,13 @@
             <!-- Converter -->
 
             <s:BoolToTextConverter x:Key="YesNoConverter"
-                                   TrueValue="Yes"
-                                   FalseValue="No" />
+                                   TrueValue="Yes" FalseValue="No" />
 
             <s:BoolToTextConverter x:Key="OnOffConverter"
-                                   TrueValue="On"
-                                   FalseValue="Off" />
+                                   TrueValue="On" FalseValue="Off" />
 
             <s:BoolToTextConverter x:Key="SourceConverter"
-                                   TrueValue="MDM"
-                                   FalseValue="Default" />
+                                   TrueValue="MDM" FalseValue="Default" />
 
             <!-- Layout -->
 

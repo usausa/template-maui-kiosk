@@ -17,8 +17,7 @@
             <!-- Converter -->
 
             <s:BoolToTextConverter x:Key="AppliedConverter"
-                                   TrueValue="Applied"
-                                   FalseValue="Not applied" />
+                                   TrueValue="Applied" FalseValue="Not applied" />
 
             <!-- Layout -->
 
