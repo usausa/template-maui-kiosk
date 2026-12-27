@@ -77,7 +77,7 @@ public sealed class KioskPolicyViewModel : AppViewModelBase
             lockTask.Start();
         }
 
-        await dialog.Toast("Policy applied");
+        await dialog.ToastAsync("Policy applied");
     }
 
     private async Task ClearPolicyAsync()
@@ -89,6 +89,6 @@ public sealed class KioskPolicyViewModel : AppViewModelBase
 
         deviceOwner.ClearPolicy();
         Kiosk.RefreshPolicy();
-        await dialog.Toast("Policy cleared");
+        await dialog.ToastAsync("Policy cleared");
     }
 }

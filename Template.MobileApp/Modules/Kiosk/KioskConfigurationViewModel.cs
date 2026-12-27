@@ -127,7 +127,7 @@ public sealed partial class KioskConfigurationViewModel : AppViewModelBase
             String.IsNullOrEmpty(UpdateLocation) ? null : UpdateLocation,
             String.IsNullOrEmpty(LockScreenInfo) ? null : LockScreenInfo,
             String.IsNullOrEmpty(SupportMessage) ? null : SupportMessage));
-        await dialog.Toast("Configuration sent");
+        await dialog.ToastAsync("Configuration sent");
     }
 
     private async Task ClearAsync()
@@ -138,6 +138,6 @@ public sealed partial class KioskConfigurationViewModel : AppViewModelBase
         }
 
         deviceOwner.ClearConfiguration();
-        await dialog.Toast("Configuration cleared");
+        await dialog.ToastAsync("Configuration cleared");
     }
 }
