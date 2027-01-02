@@ -41,7 +41,7 @@ public sealed class KioskUpdateViewModel : AppViewModelBase
 
         UpdateCommand = MakeAsyncCommand(UpdateAsync, () => Kiosk.UpdateLocation is not null);
 
-        Observe(Kiosk.AsObservable(nameof(KioskState.UpdateLocation)), UpdateCommand);
+        Observe(Kiosk.ObserveProperty(nameof(KioskState.UpdateLocation)), UpdateCommand);
     }
 
     //--------------------------------------------------------------------------------

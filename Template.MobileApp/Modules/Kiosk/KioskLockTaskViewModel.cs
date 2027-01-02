@@ -41,7 +41,7 @@ public sealed class KioskLockTaskViewModel : AppViewModelBase
         StopCommand = MakeAsyncCommand(StopLockTaskAsync, () => Kiosk.LockTaskState != LockTaskState.None);
         OpenSettingsCommand = MakeDelegateCommand(AndroidHelper.OpenSettings, () => Kiosk.LockTaskState == LockTaskState.None);
 
-        var lockTaskStateChanged = Kiosk.AsObservable(nameof(KioskState.LockTaskState));
+        var lockTaskStateChanged = Kiosk.ObserveProperty(nameof(KioskState.LockTaskState));
         Observe(lockTaskStateChanged, StartCommand);
         Observe(lockTaskStateChanged, StopCommand);
         Observe(lockTaskStateChanged, OpenSettingsCommand);

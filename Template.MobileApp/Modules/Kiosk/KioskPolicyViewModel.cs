@@ -40,7 +40,7 @@ public sealed class KioskPolicyViewModel : AppViewModelBase
         ApplyPolicyCommand = MakeAsyncCommand(ApplyPolicyAsync, () => !Kiosk.IsPolicyApplied);
         ClearPolicyCommand = MakeAsyncCommand(ClearPolicyAsync, () => Kiosk.IsPolicyApplied);
 
-        var policyAppliedChanged = Kiosk.AsObservable(nameof(KioskState.IsPolicyApplied));
+        var policyAppliedChanged = Kiosk.ObserveProperty(nameof(KioskState.IsPolicyApplied));
         Observe(policyAppliedChanged, ApplyPolicyCommand);
         Observe(policyAppliedChanged, ClearPolicyCommand);
     }
